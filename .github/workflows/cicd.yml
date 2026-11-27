@@ -5,8 +5,8 @@ on:
 
 jobs:
    code:
-       runs-on: ubuntu-latest
-       steps:
+      runs-on: ubuntu-latest
+      steps:
            - name: Clone the Code
              run: echo "Cloning the Code"
    build:
