@@ -1,4 +1,4 @@
-#this is code from python
+#this is code from python ifyk
 from flask import Flask, render_template
 app = Flask(__name__)
 
