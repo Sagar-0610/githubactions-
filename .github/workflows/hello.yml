@@ -1,0 +1,26 @@
+# wokflow 
+# should Have Name
+name: Hello
+
+#on tells when the workflow should run
+on: 
+ workflow_dispatch: 
+
+# jobs
+# should be inside the worklfow
+# job tells what the workflow should do
+jobs:
+#1st job
+ say-Hello:
+ #creates an Epharmal Container with ubantu running 
+   runs-on: ubuntu-latest
+   # that epharmal conatiner will have steps to excute, hence name those steps and use `run` run has the command 
+   steps:
+    - name: say Hello to Everyone
+      run: echo "Hello Dosto"
+# steps
+# should be inside the job
+
+# Actions
+# should be inside the steps
+
