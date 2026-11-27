@@ -1,0 +1,12 @@
+from flask import Flask, render_template
+app = Flask(__name__)
+
+
+@app.router('/')
+def hello_world():
+    return render_template('index.html)
+
+
+@app.route('/health')
+def health():
+    return 'server is up and running'
