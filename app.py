@@ -1,5 +1,5 @@
 #this is code from python ifyk
-#thsi flask app 
+#thsi flask app and much more
 from flask import Flask, render_template
 app = Flask(__name__)
 
